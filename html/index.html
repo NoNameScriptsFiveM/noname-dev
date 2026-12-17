@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>NoName Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="menu" class="hidden">
+        <div class="glow"></div>
+        <div class="head" id="drag">
+            <div class="logo" id="logo"></div>
+            <div class="titles">
+                <div class="brand">NONAME <b>DEV</b><span class="ver">v2</span></div>
+                <div class="title" id="title">NoName Dev</div>
+            </div>
+            <div class="head-right">
+                <div class="clock" id="clock">00:00</div>
+                <div class="mouse-badge" id="mouseBadge">
+                    <svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 7v4"/></svg>
+                </div>
+            </div>
+        </div>
+        <div class="bar">
+            <div class="crumbs" id="crumbs"></div>
+            <div class="count" id="count"></div>
+        </div>
+        <div id="hero" class="hidden"></div>
+        <div class="body">
+            <div class="wrap" id="wrap"><div class="grid" id="grid"></div></div>
+            <div class="scroll" id="scroll"><div class="thumb" id="thumb"></div></div>
+        </div>
+        <div class="desc hidden" id="desc"></div>
+        <div class="foot" id="foot"></div>
+    </div>
+
+    <div id="coords" class="hidden">
+        <div class="c-row main">
+            <span><b>X</b><i id="cx">0</i></span>
+            <span><b>Y</b><i id="cy">0</i></span>
+            <span><b>Z</b><i id="cz">0</i></span>
+            <span><b>H</b><i id="ch">0</i></span>
+        </div>
+        <div class="c-row sub" id="csub"></div>
+    </div>
+
+    <div id="laser" class="hidden"></div>
+    <div id="helpbar" class="hidden"></div>
+    <div id="announce" class="hidden"></div>
+    <div id="toasts"></div>
+
+    <div id="modal" class="hidden">
+        <div class="box">
+            <div class="m-head">
+                <div class="m-icon" id="mIcon"></div>
+                <div class="m-title" id="mTitle"></div>
+            </div>
+            <div class="m-text hidden" id="mText"></div>
+            <input id="mInput" type="text" autocomplete="off" spellcheck="false">
+            <div class="m-actions">
+                <button id="mNo" class="ghost">Annuler</button>
+                <button id="mYes">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="cprompt" class="hidden">
+        <div class="cp-head">
+            <div class="cp-ic" id="cpIc"></div>
+            <div class="cp-t" id="cpTitle"></div>
+        </div>
+        <input id="cpText" type="text" readonly spellcheck="false">
+        <div class="cp-keys" id="cpKeys"></div>
+    </div>
+
+    <textarea id="clip"></textarea>
+    <script src="script.js"></script>
+</body>
+</html>
